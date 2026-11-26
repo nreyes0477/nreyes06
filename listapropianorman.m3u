@@ -1167,7 +1167,7 @@ https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 #EXTINF:-1 tvg-chno="314" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Las_Estrellas_logo_%282016%29.png" group-title="México",Las Estrellas MX ² 🇲🇽
 http://181.78.79.131:8000/play/a0qu
 
-#EXTINF:-1 tvg-chno="314" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Las_Estrellas_logo_%282016%29.png"bgroup-title="México",Las Estrellas Latino -2hr 🇲🇽
+#EXTINF:-1 tvg-chno="314" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Las_Estrellas_logo_%282016%29.png" group-title="México",Las Estrellas Latino -2hr 🇲🇽
 http://magmas.xyz:80/live/MyBOXXTV2024/SILVERsat173929HH/162200.ts
 
 #EXTINF:-1 tvg-chno="315" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2019/10/Multimedios-TV-Canal-6-en-vivo-Online.png?resize=1068%2C601&ssl=1" group-title="México",Multimedios Canal 6 ¹ 🇲🇽
@@ -1600,7 +1600,7 @@ http://181.78.12.119:16123/play/ch52/index.m3u8
 #EXTINF:-1 tvg-chno="533" tvg-logo="https://mediaplan.com.gt/wp-content/uploads/2021/02/cinehispano.png" group-title="Cine y Películas",Cine Hispano ²
 http://181.78.12.119:16123/play/ch51/index.m3u8
 
-#EXTINF:-1 tvg-chno="533" tvg-logo="https://mediaplan.com.gt/wp-content/uploads/2021/02/cinepremium.png"bgroup-title="Cine y Películas",Cine Premium ²
+#EXTINF:-1 tvg-chno="533" tvg-logo="https://mediaplan.com.gt/wp-content/uploads/2021/02/cinepremium.png" group-title="Cine y Películas",Cine Premium ²
 http://181.78.12.119:16123/play/ch49/index.m3u8
 
 #EXTINF:-1 tvg-chno="533" tvg-logo="https://contenidostv.b-cdn.net/images/clover512.jpg" group-title="Cine y Películas",Clover Channel ²
@@ -2146,7 +2146,7 @@ https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 #EXTINF:-1 tvg-chno="699" tvg-logo="https://xtrematv.com/wp-content/uploads/2025/08/5.jpg" group-title="Deportes",CNAR Deportes ¹ 🇦🇷
 https://stmv6.voxtvhd.com.br/cnardeportes/cnardeportes/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="699" tvg-logo="https://telecentro.com.ar/img/cm/channels/deportv%20128.png"bgroup-title="Deportes",DeporTV ² 🇦🇷
+#EXTINF:-1 tvg-chno="699" tvg-logo="https://telecentro.com.ar/img/cm/channels/deportv%20128.png" group-title="Deportes",DeporTV ² 🇦🇷
 http://45.188.229.33:8000/play/a1cq/index.m3u8
 
 #EXTINF:-1 tvg-chno="700" tvg-logo="https://vmlatino.com/wp-content/uploads/2022/03/VM-LATINO-transp.png" group-title="Música",VM Latino ¹
