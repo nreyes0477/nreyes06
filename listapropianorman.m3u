@@ -1141,13 +1141,13 @@ http://go.iptvhn.net:25461/streaming/clients_live.php?username=5794&password=579
 http://138.59.177.78:9999/play/a04q/index.m3u8
 
 #EXTINF:-1 tvg-chno="311" tvg-logo="https://mexico.mom-gmr.org/typo3temp/_processed_/e/5/csm_11514-1329_import_d340a10fce.png" group-title="México",Azteca Uno 🇲🇽
-http://latintvplus.com:8000/live/MyBOXXTV2024/SILVERsat173929HH/129032.ts
+http://domtvs.dyndns.tv:8080/live/teocontenido/zzwcXpSufJ/90192.ts
 
 #EXTINF:-1 tvg-chno="311" tvg-logo="https://mexico.mom-gmr.org/typo3temp/_processed_/e/5/csm_11514-1329_import_d340a10fce.png" group-title="México",Azteca Uno -1hr 🇲🇽
-http://velive.lat:8080/live/Nexp328737/29971731/480207.ts
+http://domtvs.dyndns.tv:8080/live/teocontenido/zzwcXpSufJ/491843.ts
 
 #EXTINF:-1 tvg-chno="311" tvg-logo="https://mexico.mom-gmr.org/typo3temp/_processed_/e/5/csm_11514-1329_import_d340a10fce.png" group-title="México",Azteca Uno -2hr 🇲🇽
-http://weibplus.is:80/live/ArguedasJuan34/VCp8GFFeJ5/755505.ts
+http://domtvs.dyndns.tv:8080/live/teocontenido/zzwcXpSufJ/334762.ts
 
 #EXTINF:-1 tvg-chno="312" tvg-logo="https://cdn.mitvstatic.com/channels/mx_azteca-7_m.png" group-title="México",Azteca 7 ² 🇲🇽
 http://45.189.151.7:8000/play/a05e/index.m3u8
