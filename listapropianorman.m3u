@@ -1141,7 +1141,7 @@ http://go.iptvhn.net:25461/streaming/clients_live.php?username=5794&password=579
 http://138.59.177.78:9999/play/a04q/index.m3u8
 
 #EXTINF:-1 tvg-chno="311" tvg-logo="https://mexico.mom-gmr.org/typo3temp/_processed_/e/5/csm_11514-1329_import_d340a10fce.png" group-title="México",Azteca Uno 🇲🇽
-http://domtvs.dyndns.tv:8080/live/teocontenido/zzwcXpSufJ/75558.ts
+http://domtvs.dyndns.tv:8080/live/teocontenido/zzwcXpSufJ/90191.ts
 
 #EXTINF:-1 tvg-chno="311" tvg-logo="https://mexico.mom-gmr.org/typo3temp/_processed_/e/5/csm_11514-1329_import_d340a10fce.png" group-title="México",Azteca Uno -1hr 🇲🇽
 http://domtvs.dyndns.tv:8080/live/teocontenido/zzwcXpSufJ/491843.ts
