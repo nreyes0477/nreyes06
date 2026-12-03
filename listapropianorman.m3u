@@ -1034,9 +1034,6 @@ http://magmas.xyz:80/live/MyBOXXTV2024/SILVERsat173929HH/126253.ts
 #EXTINF:-1 tvg-chno="271" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2018/03/neox-en-directo-online-y-en-vivo.png" group-title="España",Neox 🇪🇸
 http://magmas.xyz:80/live/MyBOXXTV2024/SILVERsat173929HH/289973.ts
 
-#EXTINF:-1 tvg-chno="272" tvg-logo="https://fotografias.antena3.com/clipping/cmsimages01/2015/03/06/AB8DB790-3557-4F20-95C3-830A2A8A3970/70.jpg" group-title="España",Nova 🇪🇸
-http://magmas.xyz:80/live/MyBOXXTV2024/SILVERsat173929HH/126237.ts
-
 #EXTINF:-1 tvg-chno="272" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2018/01/be-mad-en-directo-online-y-en-vivo.png" group-title="España",Be Mad 🇪🇸
 http://magmas.xyz:80/live/MyBOXXTV2024/SILVERsat173929HH/126243.ts
 
@@ -1049,8 +1046,11 @@ http://daleplay.vip:80/live/hghc4@3gf(n)!/kmgd56(e)3@400/316209.ts
 #EXTINF:-1 tvg-chno="273" tvg-logo="tvg-logo="https://tvendirecto.es/wp-content/uploads/TRECE-en-directo.png" group-title="España",Trece ¹ 🇪🇸
 https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="273" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Factor%C3%ADa_de_Ficci%C3%B3n.svg/250px-Factor%C3%ADa_de_Ficci%C3%B3n.svg.png" group-title="España",FDF 🇪🇸
+#EXTINF:-1 tvg-chno="273" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Factor%C3%ADa_de_Ficci%C3%B3n.svg/250px-Factor%C3%ADa_de_Ficci%C3%B3n.svg.png" group-title="España",FDF 🇪🇸 *
 http://magmas.xyz:80/live/MyBOXXTV2024/SILVERsat173929HH/126385.ts
+
+#EXTINF:-1 tvg-chno="273" tvg-logo="https://fotografias.antena3.com/clipping/cmsimages01/2015/03/06/AB8DB790-3557-4F20-95C3-830A2A8A3970/70.jpg" group-title="España",Nova 🇪🇸
+http://magmas.xyz:80/live/MyBOXXTV2024/SILVERsat173929HH/126237.ts
 
 #EXTINF:-1 tvg-chno="273" tvg-logo="https://4.bp.blogspot.com/-h9BJKRxw8N0/UQiCfEPMFdI/AAAAAAAAA9g/RTmoXgqUqaQ/s1600/divinity.jpg" group-title="España",Divinity 🇪🇸
 http://magmas.xyz:80/live/MyBOXXTV2024/SILVERsat173929HH/126201.ts
