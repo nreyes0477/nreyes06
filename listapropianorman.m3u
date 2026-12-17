@@ -879,7 +879,7 @@ http://domestipo1.online:80/live/ser682mun/5w49evr21/328916.m3u8
 http://domestipo1.online:80/live/ser682mun/5w49evr21/2143.m3u8
 
 #EXTINF:-1 tvg-chno="230" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/chilevision-mediano.png" group-title="Chile",Chilevisión ² 🇨🇱
-http://45.188.229.33:8000/play/a135/index.m3u8
+http://205.235.6.29:8000/play/a10w/index.m3u8
 
 #EXTINF:-1 tvg-chno="231" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tvn_chile-mediano.png" group-title="Chile",TVN ² 🇨🇱
 http://45.188.229.33:8000/play/a134/index.m3u8
