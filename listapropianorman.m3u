@@ -48,12 +48,8 @@ http://45.163.139.42:8000/play/a04x/index.m3u8
 #EXTINF:-1 tvg-chno="4" tvg-logo="https://i.imgur.com/5arZEgO.png" group-title="Nacionales",Canal 4 ¹ 🇨🇷
 https://d2pdmpypqinyd5.cloudfront.net/0_3/index.m3u8
 
-http://45.186.106.207:8000/play/a09t/index.m3u8
-
 #EXTINF:-1 tvg-chno="6" tvg-logo="https://i.imgur.com/nfKJftW.png" group-title="Nacionales",Canal 6 ¹ 🇨🇷
 https://dtwn0mjllww8x.cloudfront.net/0_3/index.m3u8
-
-http://45.163.139.42:8000/play/a02o/index.m3u8
 
 #EXTINF:-1 tvg-chno="7" tvg-logo="https://i.imgur.com/ctnvE3c.png" group-title="Nacionales",Canal 7 ¹ 🇨🇷
 #EXTVLCOPT:http-referrer=https://bradmax.com/client/embed-player/c7c83ebb46fa89529a7383d933e2038729f8e4c9_13428?id=tv7&mediaUrl=https://cdn01.teletica.com/TeleticaLiveStream/Stream/playlist_dvr.m3u8&mediaUrl2=https://6zklxk9bdw9b-hls-live.5centscdn.com/TeleticaLiveStream/d072c3a8dde8622c607ecd258fd628e8.sdp/playlist_dvr.m3u8
@@ -68,8 +64,6 @@ https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445/master.m3u8
 #EXTINF:-1 tvg-chno="11" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgc6LkOjvvuirGu-dZ63kzj8tvwS60MzA2i_IPV0jDLp8v00Lrned76Bdn5u7FuLVz4MYx0e48ndtn5dwqq5xfkp0poPMeV9DmprlgzwPPtZukYLnQa14Jo4gDOH91x5T8BaYZjUYSJbrE/s1600/canal+11+en+vivo.png" group-title="Nacionales",Canal 11 ¹ 🇨🇷
 https://d1xi959ygvr37r.cloudfront.net/0_3/index.m3u8
 
-http://45.163.139.42:8000/play/a03a/index.m3u8
-
 #EXTINF:-1 tvg-chno="13" tvg-logo="https://observador.cr/wp-content/uploads/2022/07/Logo-nuevo-canal-13-768x692.png" group-title="Nacionales",Canal 13 ² 🇨🇷
 http://45.163.139.42:8000/play/a02r/index.m3u8
 
@@ -83,8 +77,6 @@ http://45.163.139.42:8000/play/a02x/index.m3u8
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta118.cdnmedia.tv/trivisionlive/rtmp01-900/chunklist.m3u8?DVR=
-
-http://velive.lat:8080/live/Nexp328737/29971731/83332.ts
 
 #EXTINF:-1 tvg-chno="15" tvg-logo="https://image.roku.com/developer_channels/prod/15028c316a76bcd9408f730b04579257af5273595c5049db126ba4540b81a936.png" group-title="Nacionales",Canal 38 ¡Opa! ¹ 🇨🇷
 https://5fe2654d6127d.streamlock.net/genteopabackup/videogenteopabackup/playlist.m3u8
@@ -253,7 +245,6 @@ https://estrella-news-oando.amagi.tv:443/playlistR1080p.m3u8
 
 #EXTINF:-1 tvg-chno="51" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Newsmax_logo.svg/500px-Newsmax_logo.svg.png" group-title="Noticias",News Max ¹ 🇺🇸
 https://d29h829bjuxghm.cloudfront.net/hls/index.m3u8?ads.xumo_channelId=99992174&ads.xumo_streamId=99992174&ads.channelId=99992174&ads.csid=lgchannels_mx_newsmax_ssai&ads.channelName=newsmax_es&ads.xumo_contentName=Newsmax&ads.xumo_contentId=141&ads.xumo_providerName=Newsmax&ads.xumo_providerId=141&ads.content_category=IAB1-7&ads.content_genre=news&ads.content_language=es&ads.content_rating=tv-g&ads.coppa=0&ads.did=[IFA]&ads.is_lat=[LMT]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.appName=[APP_NAME]&ad
-s.app_bundle=[APP_BUNDLE]&ads.app_version=[APP_VERSION]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_storeurl=[APP_STOREURL]
 
 #EXTINF:-1 tvg-chno="51" tvg-logo="https://www.prensa-latina.cu/wp-content/uploads/2023/07/2._Identificador_Horizontal_Color-Institucional-1-1536x393.png" group-title="Noticias",PL Prensa Latina ¹ 🇨🇺
 https://eu1.servers10.com:8081/8192/index.m3u8
@@ -362,7 +353,6 @@ https://jireh-5-hls-video-us-isp.dps.live/hls-video/567ffde3fa319fadf3419efda256
 
 #EXTINF:-1 tvg-chno="51" tvg-logo="https://www.perfil.com/img/minisitios/econocanal/logo.png?v=1" group-title="Noticias",Canal Economía ¹ 🇦🇷
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8
-
 
 #EXTINF:-1 tvg-chno="52" tvg-logo="https://academiajoven.es/wp-content/uploads/2020/09/xataka.png" group-title="Educativos",Xataka TV ¹ 🇪🇸
 https://wbd-xat.otteravision.com/wbd/xat/xat.m3u8
@@ -592,7 +582,6 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3
 #EXTINF:-1 tvg-chno="100" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Rakuten_Viki_2022.svg/500px-Rakuten_Viki_2022.svg.png" group-title="24/7 Novelas",Rakuten Viki ¹
 https://b8ee598f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1Jha3V0ZW5WaWtpX0hMUw/manifest.m3u8
 
-
 #EXTINF:-1 tvg-chno="105" tvg-logo="https://play-lh.googleusercontent.com/OdWhvPhBs4DfqmC_0TgmlZELLX_8UHlmXqOWOvYMIVLsEncE2tRPHI-2xUiAbJRxJVtg=s75-rw" group-title="Cine Latinos",Neo TV ¹ 🇦🇷
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
 
@@ -769,8 +758,6 @@ https://stmv3.voxtvhd.com.br/xtremaretrocartoons/xtremaretrocartoons/playlist.m3
 
 #EXTINF:-1 tvg-chno="105" tvg-logo="https://lovetvchannels.com/wp-content/uploads/2025/04/Trailers_circle.png" group-title="Cine Latinos",Tráilers TV 🇪🇸
 https://bit.ly/3WChqoj?ESBC1700004PX.m3u8
-
-
 
 
 EXTINF:-1 tvg-chno="110" tvg-logo="https://babyfirsttv.com/wp-content/uploads/2024/03/babyfirst_logo_2022-1536x303.png" group-title="Infantiles",Baby Firts ¹ 🇺🇸
@@ -2363,17 +2350,6 @@ http://go.iptvhn.net:25461/live/7789/7789/62.m3u8
 
 #EXTINF:-1 tvg-chno="784" tvg-logo="https://cdn6.aptoide.com/mundoandroid2020/15ee2631cca3f82c7b3cc2cf2bc0bba6_icon.png" group-title="Música",The Retro Channel
 https://5fd5567570c0e.streamlock.net/theretrochannel/stream/playlist.m3u8
-
-
-#EXTINF:-1 tvg-chno="800" tvg-logo="https://images.mediotiempo.com/LHJ53bTlIOP881-ROMSPccGCZVA=/345x194/uploads/media/2026/08/05/inicia-granja-vip-conoce-fecha.jpg" group-title="Reality",La Granja Vip (Cam1) 🇲🇽
-http://weibplus.is:80/live/ArguedasJuan34/VCp8GFFeJ5/1718718.ts
-
-#EXTINF:-1 tvg-chno="800" tvg-logo="https://images.mediotiempo.com/LHJ53bTlIOP881-ROMSPccGCZVA=/345x194/uploads/media/2026/08/05/inicia-granja-vip-conoce-fecha.jpg" group-title="Reality",La Granja Vip (Cam2) 🇲🇽
-http://weibplus.is:80/live/ArguedasJuan34/VCp8GFFeJ5/1718719.ts
-
-#EXTINF:-1 tvg-chno="800" tvg-logo="https://images.mediotiempo.com/LHJ53bTlIOP881-ROMSPccGCZVA=/345x194/uploads/media/2026/08/05/inicia-granja-vip-conoce-fecha.jpg" group-title="Reality",La Granja Vip (Cam2) 🇲🇽
-http://velive.lat:8080/live/Nexp328737/29971731/471895.ts
-
 
 
 
