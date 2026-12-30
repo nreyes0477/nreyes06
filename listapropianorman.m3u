@@ -43,8 +43,6 @@ https://vid.canal1cr.com:3424/multi_live/play_720.m3u8
 #EXTINF:-1 tvg-chno="2" tvg-logo="https://cdrcomercial.cr/sites/default/files/styles/large/public/2022-08/LOGO-CANAL-2.png" group-title="Nacionales",Canal 2 ¹ 🇨🇷
 https://d1z2wbg3v3ad8l.cloudfront.net/0_3/index.m3u8
 
-http://45.163.139.42:8000/play/a04x/index.m3u8
-
 #EXTINF:-1 tvg-chno="4" tvg-logo="https://i.imgur.com/5arZEgO.png" group-title="Nacionales",Canal 4 ¹ 🇨🇷
 https://d2pdmpypqinyd5.cloudfront.net/0_3/index.m3u8
 
@@ -760,7 +758,7 @@ https://stmv3.voxtvhd.com.br/xtremaretrocartoons/xtremaretrocartoons/playlist.m3
 https://bit.ly/3WChqoj?ESBC1700004PX.m3u8
 
 
-EXTINF:-1 tvg-chno="110" tvg-logo="https://babyfirsttv.com/wp-content/uploads/2024/03/babyfirst_logo_2022-1536x303.png" group-title="Infantiles",Baby Firts ¹ 🇺🇸
+#EXTINF:-1 tvg-chno="110" tvg-logo="https://babyfirsttv.com/wp-content/uploads/2024/03/babyfirst_logo_2022-1536x303.png" group-title="Infantiles",Baby Firts ¹ 🇺🇸
 https://stitcher-ipv4.pluto.tv/v2/stitch/embed/hls/channel/5f4fb4cf605ddf000748e16f/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus&masterJWTPassthrough=1&authToken=eyJhbGciOiJIUzI1NiIsImtpZCI6Ijc1M2FiNGVlLTc4NjktNDE2Yy05ZjI2LWIxYWYxNjU4YjAyNiIsInR5cCI6IkpXVCJ9.eyJwYXJ0bmVyIjoic2Ftc3VuZ3R2cGx1cyIsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJmbGF0dGVuQmFzZVVybCI6dHJ1ZX0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVyUGFydG5lclNob3dTbGF0ZSI6eyJlbmFibGVkIjp0cnVlfX0sImlzcyI6InNlcnZpY2UtcGFydG5lci1hdXRoLnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6YzJGdGMzVnVaM1IyY0d4MWN3PT0iLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzc3NTI2ODQ4LCJpYXQiOjE3Nzc0NDA0NDgsImp0aSI6IjFjYzY3NWZiLWZkNjMtNGVlYS04YjkwLTdhYTJiMGYwNzI3MiJ9.YZgsIIznqhJqk6fzCMz3MDvy9SItMK16ar6k2jdV_s8
 
 #EXTINF:-1 tvg-chno="110" tvg-logo="https://babyfirsttv.com/wp-content/uploads/2024/03/babyfirst_logo_2022-1536x303.png" group-title="Infantiles",Baby Firts 🇺🇸
